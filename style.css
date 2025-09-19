@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #555;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  margin: 20px auto;
+  max-width: 800px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #444;
+}
+
+/* Skills */
+ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+/* Contact Button */
+button {
+  padding: 10px 20px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #222;
+}
